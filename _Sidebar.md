@@ -15,7 +15,7 @@
 - [Material preparation: scheduling, not MRP](https://github.com/qunevo/apex/wiki/Material-Preparation)
 - [Search and objectives](https://github.com/qunevo/apex/wiki/Search-and-Objectives)
 - [Combined improvement](https://github.com/qunevo/apex/wiki/Combined-Improvement)
-- [Direct schedule evolution (APEX 0.6)](https://github.com/qunevo/apex/wiki/Direct-Schedule-Evolution)
+- [Direct schedule evolution](https://github.com/qunevo/apex/wiki/Direct-Schedule-Evolution)
 - [Declarative scheduling](https://github.com/qunevo/apex/wiki/Declarative-Scheduling)
 
 **Development and evidence**
@@ -25,6 +25,7 @@
 - [Migration audit: legacy v2 to Rust](https://github.com/qunevo/apex/wiki/Migration-Audit)
 - [Source distribution](https://github.com/qunevo/apex/wiki/Publication)
 - [Wiki publication](https://github.com/qunevo/apex/wiki/Wiki-Publication)
+- [Repository layout and distribution](https://github.com/qunevo/apex/wiki/Repository-Layout)
 
 **Licensing**
 
