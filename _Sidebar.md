@@ -8,10 +8,14 @@
 - [Rust implementation and operating guide](https://github.com/qunevo/apex/wiki/Operating-Guide)
 - [Chat-led scheduling](https://github.com/qunevo/apex/wiki/Agent-Workflows)
 - [Agent integration](https://github.com/qunevo/apex/wiki/Agent-Integration)
+- [Server configuration and customization packages](https://github.com/qunevo/apex/wiki/Server-Configuration)
+- [Start APEX with Docker Compose](https://github.com/qunevo/apex/wiki/Containers)
+- [Control platform](https://github.com/qunevo/apex/wiki/Control-Platform)
+- [MCP App insights and customization views](https://github.com/qunevo/apex/wiki/MCP-App-Overview)
 
 **Reference**
 
-- [Executable data model: apex.v3.4](https://github.com/qunevo/apex/wiki/Data-Model)
+- [Executable scheduling data model](https://github.com/qunevo/apex/wiki/Data-Model)
 - [Material preparation: scheduling, not MRP](https://github.com/qunevo/apex/wiki/Material-Preparation)
 - [Search and objectives](https://github.com/qunevo/apex/wiki/Search-and-Objectives)
 - [Combined improvement](https://github.com/qunevo/apex/wiki/Combined-Improvement)
@@ -21,7 +25,7 @@
 **Development and evidence**
 
 - [Current architecture](https://github.com/qunevo/apex/wiki/Architecture)
-- [Synthetic scheduling policies](https://github.com/qunevo/apex/wiki/Synthetic-Customization)
+- [Demo model boundary](https://github.com/qunevo/apex/wiki/Synthetic-Customization)
 - [Migration audit: legacy v2 to Rust](https://github.com/qunevo/apex/wiki/Migration-Audit)
 - [Source distribution](https://github.com/qunevo/apex/wiki/Publication)
 - [Wiki publication](https://github.com/qunevo/apex/wiki/Wiki-Publication)
